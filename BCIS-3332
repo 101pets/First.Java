@@ -1,0 +1,101 @@
+/*
+ * Name: Saul Contreras
+ * Course: BCIS-3332 (Java Programming)
+ * Instructor: Dr. Tyson McMillan
+ * Editor/IDE used: Replit (plain Java template)
+ */
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        // 1) OUTPUT to screen (poem) — credit the source
+        System.out.println("=== 1) Output Example (Poem) ===");
+        System.out.println("\"Hope\" is the thing with feathers—");
+        System.out.println("That perches in the soul—");
+        System.out.println("And sings the tune without the words—");
+        System.out.println("And never stops—at all—");
+        System.out.println("—Emily Dickinson (Public Domain)\n");
+
+        // 2) DATA TYPES — declare & initialize a few common types
+        System.out.println("=== 2) Data Types ===");
+        int myInt = 42;
+        double myDouble = 3.14159;
+        boolean myBool = true;
+        char myChar = 'J';
+        String myText = "Java";
+        System.out.println("int: " + myInt);
+        System.out.println("double: " + myDouble);
+        System.out.println("boolean: " + myBool);
+        System.out.println("char: " + myChar);
+        System.out.println("String: " + myText + "\n");
+
+        // 3) USER INPUT — simple Scanner examples
+        System.out.println("=== 3) User Input ===");
+        System.out.print("Enter your name: ");
+        String name = sc.nextLine();
+        System.out.print("Enter your age (integer): ");
+        int yourAge = Integer.parseInt(sc.nextLine()); // keep it simple
+        System.out.println("Hello, " + name + "! Age noted.\n");
+
+        // 4) CALCULATIONS — basic arithmetic
+        System.out.println("=== 4) Calculations ===");
+        int x = 10, y = 3;
+        System.out.println(x + " + " + y + " = " + (x + y));
+        System.out.println(x + " - " + y + " = " + (x - y));
+        System.out.println(x + " * " + y + " = " + (x * y));
+        System.out.println(x + " / " + y + " = " + (x / y)); // integer division
+        System.out.println(x + " % " + y + " = " + (x % y) + "\n");
+
+        // 5) IF / ELSE-IF / ELSE — compare ages
+        System.out.println("=== 5) If / Else Comparison ===");
+        System.out.print("Enter your favorite celebrity's name: ");
+        String celeb = sc.nextLine();
+        System.out.print("Enter " + celeb + "'s age (integer): ");
+        int celebAge = Integer.parseInt(sc.nextLine());
+        if (yourAge < celebAge) {
+            System.out.println("You are younger than " + celeb + ".");
+        } else if (yourAge > celebAge) {
+            System.out.println("You are older than " + celeb + ".");
+        } else {
+            System.out.println("You and " + celeb + " are the same age!");
+        }
+        System.out.println();
+
+        // 6) LOOPS — for, while, do-while, foreach
+        System.out.println("=== 6) Loops ===");
+
+        System.out.println("for loop (1..3):");
+        for (int i = 1; i <= 3; i++) {
+            System.out.println("  Count: " + i);
+        }
+
+        System.out.println("while loop (countdown 3..1):");
+        int n = 3;
+        while (n >= 1) {
+            System.out.println("  " + n);
+            n--;
+        }
+
+        System.out.println("do-while loop (runs at least once):");
+        int k = 1;
+        do {
+            System.out.println("  do-while step " + k);
+            k++;
+        } while (k <= 2);
+
+        System.out.println("foreach (enhanced for) over an array:");
+        String[] pets = {"Piglet", "Eamon", "Buddy"};
+        for (String pet : pets) {
+            System.out.println("  Pet: " + pet);
+        }
+
+        // 7) End — reminder per instructions
+        System.out.println("\n=== 7) Save & Share ===");
+        System.out.println("Dont forget to zip your folder!");
+
+        sc.close();
+    }
+}
