@@ -1,4 +1,4 @@
-# First Java – Saul Contreras
+# First Java 
 
 This repository contains my first official Java program created for **BCIS-3332 (Java Programming)**.  
 Originally written in Replit, this project has been migrated to GitHub as part of building my software engineering, cybersecurity, and IT portfolio.
